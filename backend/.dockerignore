@@ -1,0 +1,13 @@
+﻿__pycache__
+.venv
+venv
+.pytest_cache
+
+# 测试与自动化
+tests
+test
+__tests__
+
+# 其他
+.git
+*.log
